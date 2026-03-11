@@ -1,2 +1,72 @@
 
 /* Your CSS Code here. */
+#holder{
+    display:flex;
+	flex-direction:row;
+	justify-content:space-around;
+}
+#item1{
+	height:50px;
+	width:50px;
+	background-color:red;
+	order:2;
+}
+#item2{
+	height:50px;
+	width:50px;
+	background-color:blue;
+	order:3;
+}
+#item3{
+	height:50px;
+	width:50px;
+	background-color:green;
+	order:1;
+}
+/* Your CSS Code here. */
+#holder2{
+    display:flex;
+	flex-direction:row;
+	justify-content:space-around;
+	flex-wrap:wrap;
+	
+	width:300px;
+}
+#item3{
+	height:50px;
+	width:50px;
+	background-color:green;
+	order:0;
+}
+#item4{
+	height:50px;
+	width:50px;
+	background-color:green;
+	
+}
+
+#item5{
+	height:50px;
+	width:50px;
+	background-color:green;
+	
+}
+#item6{
+	height:50px;
+	width:50px;
+	background-color:green;
+	
+}
+#item7{
+	height:50px;
+	width:50px;
+	background-color:green;
+	
+}
+
+
+
+
+
+
+
